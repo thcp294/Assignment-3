@@ -1,0 +1,39 @@
+					Assignment-4 :- Understanding and Maintenance of Networks
+
+Section 1: Multiple Choice
+
+
+	1. What is the primary function of a router in a computer network?
+	
+	Ans: c) Forwarding data packets between networks
+
+	2. What is the purpose of DNS (Domain Name System) in a computer network?
+
+	Ans: c) Converting domain names to IP addresses
+
+	3. What type of network topology uses a centralized hub or switchtoconnect all devices?
+
+	Ans: a) Star
+
+	4. Which network protocol is commonly used for securely accessing and transferring files over a network? 
+
+	Ans: b) FTP
+
+Section 2: True or False
+
+	5. A firewall is a hardware or software-based security systemthat monitors and controls incoming and outgoing network trafficbased on predetermined security rules. 
+
+	Ans: True
+
+	6. DHCP (Dynamic Host Configuration Protocol) assignsstatic IP addresses to network devices automatically.
+
+	Ans: False
+
+	7. VLANs (Virtual Local Area Networks) enable network segmentation by dividing a single physical network into multiplelogical networks.
+	
+	Ans: True 
+
+Section 3: Short Answer
+
+
+	8. 
